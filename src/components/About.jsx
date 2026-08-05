@@ -1,3 +1,4 @@
+import Reveal from './Reveal'
 import './About.css'
 
 const skills = [
@@ -11,7 +12,7 @@ export default function About() {
   return (
     <section id="about" className="about">
       <div className="container about__grid">
-        <div>
+        <Reveal>
           <p className="about__eyebrow">$ cat about.md</p>
           <h2 className="about__title">About</h2>
           <p className="about__body">
@@ -32,9 +33,9 @@ export default function About() {
             M.S. in Information Technology, UNC Charlotte. B.E. in Electronics &amp;
             Communication, RGPV.
           </p>
-        </div>
+        </Reveal>
 
-        <div className="about__skills">
+        <Reveal delay={0.15} className="about__skills">
           {skills.map((group) => (
             <div key={group.group} className="about__skill-group">
               <span className="about__skill-label">{group.group}</span>
@@ -47,7 +48,7 @@ export default function About() {
               </div>
             </div>
           ))}
-        </div>
+        </Reveal>
       </div>
     </section>
   )
